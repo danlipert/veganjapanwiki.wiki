@@ -3,6 +3,7 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 # Tokyo
 * T's Tan Tan (Tokyo station)
 * T's Restaurant (Jiyugaoka)
+* Pizzakaya (Roppongi) (omni-friendly)
 
 # Osaka
 * Vegetable Cafe Aju
