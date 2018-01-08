@@ -4,6 +4,11 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * T's Tan Tan (Tokyo station)
 * T's Restaurant (Jiyugaoka)
 * Pizzakaya (Roppongi) (omni-friendly)
+* Ain Soph Ripple (Kabukicho Shinjuku)
+* Ain Soph Journey (Shinjuku)
+* Ain Soph Ginza (Ginza)
+* Ain Soph Soar (Ikebukuro)
+* The Pink Cow (Roppongi) (omni-friendly)
 
 # Osaka
 * Vegetable Cafe Aju
