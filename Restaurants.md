@@ -1,14 +1,16 @@
 Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Twitter to the hours of operation before you go, as restaurants in Japan can be closed on seemingly random days of the week. 
 
 # Tokyo
-* T's Tan Tan (Tokyo station)
-* T's Restaurant (Jiyugaoka)
+* T's Tan Tan (Tokyo station) (has mini grocery)
+* T's Restaurant (Jiyugaoka) (has mini grocery)
+* Chaya Macrobiotic (Shinjuku) (omni-friendly) (has mini grocery)
 * Pizzakaya (Roppongi) (omni-friendly)
-* Ain Soph Ripple (Kabukicho Shinjuku)
+* Ain Soph Ripple (Kabukicho Shinjuku) (has mini grocery)
 * Ain Soph Journey (Shinjuku)
 * Ain Soph Ginza (Ginza)
 * Ain Soph Soar (Ikebukuro)
 * The Pink Cow (Roppongi) (omni-friendly)
+* Olu' olu Cafe (Setagaya)
 
 # Osaka
 * Vegetable Cafe Aju
