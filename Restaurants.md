@@ -10,6 +10,7 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * Ain Soph Ginza (Ginza)
 * Ain Soph Soar (Ikebukuro)
 * The Pink Cow (Roppongi) (omni-friendly)
+* The Pink Cow (Akasaka) (omni-friendly)
 * Olu' olu Cafe (Setagaya)
 
 # Osaka
