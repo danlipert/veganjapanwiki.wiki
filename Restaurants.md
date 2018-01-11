@@ -12,6 +12,8 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * The Pink Cow (Roppongi) (omni-friendly)
 * The Pink Cow (Akasaka) (omni-friendly)
 * Olu' olu Cafe (Setagaya)
+* Moti (Futako-tamagawa) (omni-friendly) (ask helpful staff which menu items are vegan)
+* Nataraj (Ginza, Ogikubo, Aoyama, Tatashina) (vegetarian-friendly) (dairy items are marked on the menu)
 
 # Osaka
 * Vegetable Cafe Aju
