@@ -16,6 +16,7 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * Nataraj (Ginza, Ogikubo, Aoyama, Tatashina) (vegetarian-friendly) (dairy items are marked on the menu)
 * Mr. Farmer (Omotesando, Shinjuku, Roppongi, Setagaya) (omni-friendly)
 * Vegetarian Beast (Ikebukuro) *changes hours frequently, call ahead*
+* 800 Degrees Pizzeria (Shinjuku) (omni-friendly)
 
 # Osaka
 * Vegetable Cafe Aju
