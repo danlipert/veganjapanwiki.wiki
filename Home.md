@@ -6,5 +6,6 @@ Here's a collection of resources to help vegans visiting Japan or coming here to
 
 * [Restaurants](https://github.com/danlipert/veganjapanwiki/wiki/Restaurants)
 * [Online Stores](https://github.com/danlipert/veganjapanwiki/wiki/Online-Stores)
+* [Events](https://github.com/danlipert/veganjapanwiki/wiki/Events)
 
 
