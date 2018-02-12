@@ -5,7 +5,7 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * T's Restaurant (Jiyugaoka) (has mini grocery)
 * Chaya Macrobiotic (Shinjuku) (omni-friendly) (has mini grocery)
 * Pizzakaya (Roppongi) (omni-friendly)
-* Ain Soph Ripple (Kabukicho Shinjuku) (has mini grocery)
+* Ain Soph Ripple (Kabukicho Shinjuku) (has mini grocery, take-out menu)
 * Ain Soph Journey (Shinjuku)
 * Ain Soph Ginza (Ginza)
 * Ain Soph Soar (Ikebukuro)
@@ -18,8 +18,9 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * Vegetarian Beast (Ikebukuro) *changes hours frequently, call ahead*
 * 800 Degrees Pizzeria (Shinjuku) (omni-friendly)
 * Hobgoblin (Roppongi, Asakusa, Shibuya) (omni-friendly)
-* [Brown Sugar 1st](http://bs1st.com/en/aboutus/) (Harajuku) (omni-friendly)
+* [Brown Sugar 1st](http://bs1st.com/en/aboutus/) (Harajuku) (omni-friendly, take-out items)
 * [Alfred Tea Room](http://www.alfredtea.jp/) (Shinjuku, Aoyama) (omni-friendly)
+* [8ablish](http://eightablish.com/) (Omotesando) (has mini-grocery, take-out items)
 
 # Osaka
 * Vegetable Cafe Aju
