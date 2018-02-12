@@ -18,6 +18,8 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * Vegetarian Beast (Ikebukuro) *changes hours frequently, call ahead*
 * 800 Degrees Pizzeria (Shinjuku) (omni-friendly)
 * Hobgoblin (Roppongi, Asakusa, Shibuya) (omni-friendly)
+* [Brown Sugar 1st](http://bs1st.com/en/aboutus/) (Harajuku) (omni-friendly)
+* [Alfred Tea Room](http://www.alfredtea.jp/) (Shinjuku, Aoyama) (omni-friendly)
 
 # Osaka
 * Vegetable Cafe Aju
