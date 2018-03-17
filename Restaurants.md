@@ -22,6 +22,7 @@ Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Tw
 * [Brown Sugar 1st](http://bs1st.com/en/aboutus/) (Harajuku) (omni-friendly, take-out items)
 * [Alfred Tea Room](http://www.alfredtea.jp/) (Shinjuku, Aoyama) (omni-friendly)
 * [8ablish](http://eightablish.com/) (Omotesando) (has mini-grocery, take-out items)
+* [Bill's](http://billsjapan.com/en/location/tokyo) (Omotesando, Futako-tamagawa, Ginza, Odaiba) (omni-friendly)
 
 # Osaka
 * Vegetable Cafe Aju
