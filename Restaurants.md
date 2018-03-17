@@ -1,4 +1,4 @@
-Here's a list of vegan restaurants around Japan! Be sure to check Facebook or Twitter to the hours of operation before you go, as restaurants in Japan can be closed on seemingly random days of the week. 
+Here's a list of vegan and vegan-friendly restaurants around Japan! Be sure to check Facebook or Twitter to the hours of operation before you go, as restaurants in Japan can be closed on seemingly random days of the week. 
 
 # Tokyo
 * T's Tan Tan (Tokyo station) (has mini grocery)
