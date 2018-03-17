@@ -10,3 +10,7 @@ There are a TON of vegan-friendly grocery stores in Japan. Small independent gro
 
 ## Combinis
 - Natural Lawson (All over Japan)
+
+## Gourmet Food Stores
+- Cosmekitchen Biople (Tokyo, Ogikubo, Shinjuku)
+- Kaldi Coffee (Asagaya, Futako-tamagawa)
