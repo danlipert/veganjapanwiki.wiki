@@ -8,4 +8,4 @@ Here's a collection of resources to help vegans visiting Japan or coming here to
 * [Online Stores](https://github.com/danlipert/veganjapanwiki/wiki/Online-Stores)
 * [Events](https://github.com/danlipert/veganjapanwiki/wiki/Events)
 * [Grocery Stores](https://github.com/danlipert/veganjapanwiki/wiki/Vegan-Grocery-Stores)
-
+* [Vegan Friendly Areas] (https://github.com/danlipert/veganjapanwiki/wiki/Vegan-Friendly-Areas)
