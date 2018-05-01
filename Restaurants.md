@@ -5,7 +5,7 @@ Here's a list of vegan and vegan-friendly restaurants around Japan! Be sure to c
 ### Tokyo Station
 * **T's Tan Tan** (has mini grocery)
 
-_Shinjuku_
+### Shinjuku
 * **Chaya Macrobiotic** (omni-friendly) (has mini grocery)
 * **Ain Soph Ripple** (has mini grocery, take-out menu)
 * **Ain Soph Journey** (Shinjuku)
@@ -14,79 +14,71 @@ _Shinjuku_
 * [Alfred Tea Room](http://www.alfredtea.jp/) (omni-friendly)
 * **[Wired Bonbon](https://www.cafecompany.com/brands/wiredcafe/bonbon_shinjuku/)** (omni-friendly, desserts are almost all vegan)
 
-
-_Shibuya_
+### Shibuya
 * [Morioko Reimen](http://style.vegewel.com/en/tsurushiko-2/) (omni-friendly)
 * [Bluetree Tokyo](http://bluetreejapan.com) (omni-friendly)
 * Hobgoblin (Roppongi, Asakusa, Shibuya) (omni-friendly)
 
-_Harajuku_
+### Harajuku
 * [Brown Sugar 1st](http://bs1st.com/en/aboutus/) (omni-friendly, take-out items)
 * [Chiles](http://www.chiles-grill.com) (omni-friendly, take-out available)
 * [Guzman y Gomez](http://gyg.jp/guzman-y-gomez-ラフォーレ原宿店/) (omni-friendly, take-out available)
 * [Hanada Rosso](http://hanada-rosso.net) (omni-friendly)
 
-
-_Omotesando_
+### Omotesando
 * **[8ablish](http://eightablish.com/)** (has mini-grocery, take-out items)
 * [Bill's](http://billsjapan.com/en/location/tokyo) (menu changes, omni-friendly)
 * Mr. Farmer (omni-friendly)
 * [CosmeKitchen Adaptation](http://ck-adaptation.com) (omni-friendly)
 
-_Aoyama_
+### Aoyama
 * Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
 * [Alfred Tea Room](http://www.alfredtea.jp/) (omni-friendly)
 
-_Hiroo_
+### Hiroo
 * [Trueberry](http://trueberry.jp)
 
-_Ebisu_
+### Ebisu
 * **[Hemp Cafe](http://hempcafetokyo.com)**
 * [CosmeKitchen Adaptation](http://ck-adaptation.com) (omni-friendly)
 
-_Jiyugaoka_
+### Jiyugaoka
 * T's Restaurant (has mini grocery)
 
-_Roppongi_
+### Roppongi
 * Pizzakaya (omni-friendly)
 * The Pink Cow (omni-friendly)
 * Hobgoblin (omni-friendly)
 * Mr. Farmer (omni-friendly)
 
-
-_Ginza_
+### Ginza
 * Ain Soph Ginza 
 * Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
 * [Bill's](http://billsjapan.com/en/location/tokyo) (omni-friendly)
 
-
-_Ikebukuro_
+### Ikebukuro
 * Ain Soph Soar
 * [Vegetarian Beast](https://vegebeast.shopinfo.jp) (Meijiro is closest station, but within walking distance to Ikebukuro)
 
-
-_Akasaka_
+### Akasaka
 * The Pink Cow (omni-friendly)
 
-
-_Sangenjaya_
+### Sangenjaya
 * **[Olu' olu Cafe](https://ameblo.jp/oluolucafe/)** 
 
-
-_Futako-Tamagawa_
+### Futako-Tamagawa
 * Moti (omni-friendly) (ask helpful staff which menu items are vegan)
 * [Chopped Salad Days](http://www.choppedsaladdays.com)  (omni-friendly)
 * [Bill's](http://billsjapan.com/en/location/tokyo) (omni-friendly)
 
-
-_Odaiba_
+### Odaiba
 * [Bill's](http://billsjapan.com/en/location/tokyo) (omni-friendly)
 
-_Ogikubo_
+### Ogikubo
 * Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
 
-_Nishiogikubo_
-* See: [Nishiogi Vegan](http://nishiogivegan.com/business-directory/)
+### Nishiogikubo
+See: [Nishiogi Vegan](http://nishiogivegan.com/business-directory/)
 
 ***
 
