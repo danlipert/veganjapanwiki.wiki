@@ -78,7 +78,7 @@ Here's a list of vegan and vegan-friendly restaurants around Japan! Be sure to c
 * Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
 
 ### Nishiogikubo
-See: [Nishiogi Vegan](http://nishiogivegan.com/business-directory/)
+* See: [Nishiogi Vegan](http://nishiogivegan.com/business-directory/)
 
 ***
 
