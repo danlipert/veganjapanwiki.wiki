@@ -52,7 +52,7 @@ _Roppongi_
 * Pizzakaya (omni-friendly)
 * The Pink Cow (omni-friendly)
 * Hobgoblin (omni-friendly)
-* Mr. Farmer (Omotesando, Shinjuku, Roppongi, Setagaya) (omni-friendly)
+* Mr. Farmer (omni-friendly)
 
 
 _Ginza_
@@ -81,11 +81,11 @@ _Futako-Tamagawa_
 
 
 _Odaiba_
-* [Bill's](http://billsjapan.com/en/location/tokyo) (Omotesando, Futako-tamagawa, Ginza, Odaiba) (omni-friendly)
+* [Bill's](http://billsjapan.com/en/location/tokyo) (omni-friendly)
 
 
 _Ogikubo_
-* Nataraj (Ginza, Ogikubo, Aoyama, Tatashina) (vegetarian-friendly) (dairy items are marked on the menu)
+* Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
 
 
 # Osaka
