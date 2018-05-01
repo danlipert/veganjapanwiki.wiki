@@ -18,7 +18,7 @@ _Shinjuku_
 
 _Shibuya_
 * [Morioko Reimen](http://style.vegewel.com/en/tsurushiko-2/) (omni-friendly)
-
+* [Bluetree Tokyo](http://bluetreejapan.com) (omni-friendly)
 
 _Harajuku_
 * [Brown Sugar 1st](http://bs1st.com/en/aboutus/) (omni-friendly, take-out items)
