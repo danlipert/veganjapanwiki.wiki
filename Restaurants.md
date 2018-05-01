@@ -87,6 +87,8 @@ _Odaiba_
 _Ogikubo_
 * Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
 
+_Nishiogikubo_
+See: [Nishiogi Vegan](http://nishiogivegan.com/business-directory/)
 
 # Osaka
 * **Vegetable Cafe Aju**
