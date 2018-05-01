@@ -19,6 +19,7 @@ _Shinjuku_
 _Shibuya_
 * [Morioko Reimen](http://style.vegewel.com/en/tsurushiko-2/) (omni-friendly)
 * [Bluetree Tokyo](http://bluetreejapan.com) (omni-friendly)
+* Hobgoblin (Roppongi, Asakusa, Shibuya) (omni-friendly)
 
 _Harajuku_
 * [Brown Sugar 1st](http://bs1st.com/en/aboutus/) (omni-friendly, take-out items)
@@ -33,46 +34,50 @@ _Omotesando_
 * Mr. Farmer (omni-friendly)
 * [CosmeKitchen Adaptation](http://ck-adaptation.com) (omni-friendly)
 
-
 _Aoyama_
 * Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
 * [Alfred Tea Room](http://www.alfredtea.jp/) (omni-friendly)
 
+_Hiroo_
+* [Trueberry](http://trueberry.jp)
+
+_Ebisu_
+* [Hemp Cafe](http://hempcafetokyo.com)
+* [CosmeKitchen Adaptation](http://ck-adaptation.com) (omni-friendly)
 
 _Jiyugaoka_
-* T's Restaurant (Jiyugaoka) (has mini grocery)
-
+* T's Restaurant (has mini grocery)
 
 _Roppongi_
-* Pizzakaya (Roppongi) (omni-friendly)
-* The Pink Cow (Roppongi) (omni-friendly)
-* Hobgoblin (Roppongi, Asakusa, Shibuya) (omni-friendly)
+* Pizzakaya (omni-friendly)
+* The Pink Cow (omni-friendly)
+* Hobgoblin (omni-friendly)
 * Mr. Farmer (Omotesando, Shinjuku, Roppongi, Setagaya) (omni-friendly)
 
 
 _Ginza_
-* Ain Soph Ginza (Ginza)
-* Nataraj (Ginza, Ogikubo, Aoyama, Tatashina) (vegetarian-friendly) (dairy items are marked on the menu)
-* [Bill's](http://billsjapan.com/en/location/tokyo) (Omotesando, Futako-tamagawa, Ginza, Odaiba) (omni-friendly)
+* Ain Soph Ginza 
+* Nataraj (vegetarian-friendly) (dairy items are marked on the menu)
+* [Bill's](http://billsjapan.com/en/location/tokyo) (omni-friendly)
 
 
 _Ikebukuro_
-* Ain Soph Soar (Ikebukuro)
+* Ain Soph Soar
 * [Vegetarian Beast](https://vegebeast.shopinfo.jp) (Meijiro is closest station, but within walking distance to Ikebukuro)
 
 
 _Akasaka_
-* The Pink Cow (Akasaka) (omni-friendly)
+* The Pink Cow (omni-friendly)
 
 
 _Sangenjaya_
-* **[Olu' olu Cafe](https://ameblo.jp/oluolucafe/)** (Sangenjaya)
+* **[Olu' olu Cafe](https://ameblo.jp/oluolucafe/)** 
 
 
 _Futako-Tamagawa_
-* Moti (Futako-tamagawa) (omni-friendly) (ask helpful staff which menu items are vegan)
-* [Chopped Salad Days](http://www.choppedsaladdays.com) (Futako-tamagawa) (omni-friendly)
-* [Bill's](http://billsjapan.com/en/location/tokyo) (Omotesando, Futako-tamagawa, Ginza, Odaiba) (omni-friendly)
+* Moti (omni-friendly) (ask helpful staff which menu items are vegan)
+* [Chopped Salad Days](http://www.choppedsaladdays.com)  (omni-friendly)
+* [Bill's](http://billsjapan.com/en/location/tokyo) (omni-friendly)
 
 
 _Odaiba_
