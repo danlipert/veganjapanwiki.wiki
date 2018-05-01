@@ -42,7 +42,7 @@ _Hiroo_
 * [Trueberry](http://trueberry.jp)
 
 _Ebisu_
-* [Hemp Cafe](http://hempcafetokyo.com)
+* **[Hemp Cafe](http://hempcafetokyo.com)**
 * [CosmeKitchen Adaptation](http://ck-adaptation.com) (omni-friendly)
 
 _Jiyugaoka_
