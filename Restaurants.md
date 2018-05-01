@@ -2,10 +2,8 @@ Here's a list of vegan and vegan-friendly restaurants around Japan! Be sure to c
 
 # Tokyo
 
-_Tokyo Station_
+### Tokyo Station
 * **T's Tan Tan** (has mini grocery)
-
-***
 
 _Shinjuku_
 * **Chaya Macrobiotic** (omni-friendly) (has mini grocery)
@@ -89,6 +87,8 @@ _Ogikubo_
 
 _Nishiogikubo_
 * See: [Nishiogi Vegan](http://nishiogivegan.com/business-directory/)
+
+***
 
 # Osaka
 * **Vegetable Cafe Aju**
