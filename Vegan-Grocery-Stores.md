@@ -4,6 +4,7 @@ There are a TON of vegan-friendly grocery stores in Japan. Small independent gro
 - National Azabu (Azabu-Juban)
 - Natural House (Aoyama, Shimokitazawa, Meguro, Ogikubo, Nihonbashi, Ikebukuro, Yurakucho)
 - Natural Mart (Hiroo)
+- [Bonraspail](http://www.isefw.co.jp/shopinfo.html) (Shinjuku, Yokohama, Kichijoji)
 
 ## Vegan Restaurants w/ Mini-groceries
 - Chaya Macrobiotic (Shinjuku)
